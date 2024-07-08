@@ -1,6 +1,27 @@
 <a name="readme-top"></a>
 
-# 
+# LA Unit Cursor and Pivot
+Due: Tue Jul 9, 2024 11:59pmDue: Tue Jul 9, 2024 11:59pm
+Ungraded, 20 Possible Points20 Points Possible
+Attempt
+In Progress
+NEXT UP: Submit Assignment
+Unlimited Attempts Allowed
+Available after May 13, 2024 12:00amAvailable after May 13, 2024 12:00am
+
+    Finish the implementation discussed in the cursor videos including the video where you are asked to write a new cursor to allow a discount to correct category based on the current month (unsolved problem). For the unsolved problem also submit the table before executing the cursor and after executing the cursor in order to demonstrate that the cursor worked correctly. If the results contain many rows, just submit a few rows. 
+    Finish the implementations discussed in the Pivot videos. Finish all three examples mentioned in the videos. 
+
+ 
+
+Submission:
+
+    Cursors
+        first_last_cursor_solved_LA.sql demonstrating solved examples including the function. 
+        first_last_cursor_unsolved_LA.sql, implementation of the unsolved problem and results. 
+    Pivot
+        A single file consisting of implementation of all the examples: first_last_pivot_LA.sql
+
 
 --------------------------------------------------------------------------------------------------------------------------
 == We're Using GitHub Under Protest ==
